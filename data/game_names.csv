@@ -1,0 +1,51 @@
+game_id,game_name,genre
+1001,The Witcher 3: Wild Hunt,RPG
+1002,Cyberpunk 2077,RPG
+1003,Elden Ring,Action-RPG
+1004,Red Dead Redemption 2,Action-Adventure
+1005,God of War (2018),Action-Adventure
+1006,Hogwarts Legacy,Action-RPG
+1007,Baldur's Gate 3,RPG
+1008,Starfield,Action-RPG
+1009,Diablo IV,Action-RPG
+1010,Resident Evil 4 Remake,Survival Horror
+1011,Minecraft,Sandbox
+1012,Grand Theft Auto V,Action-Adventure
+1013,The Legend of Zelda: Tears of the Kingdom,Action-Adventure
+1014,Horizon Zero Dawn,Action-RPG
+1015,Final Fantasy XVI,Action-RPG
+1016,Call of Duty: Modern Warfare III,FPS
+1017,Assassin's Creed Valhalla,Action-RPG
+1018,Doom Eternal,FPS
+1019,Halo Infinite,FPS
+1020,Apex Legends,Battle Royale
+1021,Overwatch 2,FPS
+1022,Genshin Impact,Action-RPG
+1023,Destiny 2,FPS
+1024,Fortnite,Battle Royale
+1025,The Sims 4,Simulation
+1026,Stardew Valley,Simulation
+1027,Terraria,Sandbox
+1028,Factorio,Strategy
+1029,Civilization VI,Strategy
+1030,XCOM 2,Strategy
+1031,Hades,Roguelike
+1032,Dead Cells,Roguelike
+1033,Slay the Spire,Roguelike
+1034,FIFA 23,Sports
+1035,NBA 2K23,Sports
+1036,Forza Horizon 5,Racing
+1037,Gran Turismo 7,Racing
+1038,Madden NFL 23,Sports
+1039,Elden Ring,Action-RPG
+1040,Sekiro: Shadows Die Twice,Action-Adventure
+1041,Ghost of Tsushima,Action-Adventure
+1042,Spider-Man: Miles Morales,Action-Adventure
+1043,Ratchet & Clank: Rift Apart,Platformer
+1044,Astro's Playroom,Platformer
+1045,Demon's Souls,Action-RPG
+1046,Returnal,Roguelike
+1047,Deathloop,FPS
+1048,Hitman 3,Stealth
+1049,Dishonored 2,Stealth
+1050,Prey,FPS
